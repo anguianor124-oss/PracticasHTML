@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GymAssist</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div class="contenedor">
+
+        <aside class="menu">
+            <h2>GYMASSIST</h2>
+            <nav>
+                <a href="#inicio">Inicio</a>
+                <a href="#ejercicios">Ejercicios</a>
+                <a href="#registro">Registro</a>
+                <a href="#galeria">Galería</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+        </aside>
+
+        <main class="contenido">
+
+            <header id="inicio">
+                <h1>GymAssist</h1>
+                <p>Guía básica de ejercicios y control de rutinas.</p>
+            </header>
+
+            <section id="ejercicios" class="seccion">
+                <h2>Lista de ejercicios</h2>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Ejercicio</th>
+                            <th>Músculo</th>
+                            <th>Equipo</th>
+                            <th>Dificultad</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Press de banca</td>
+                            <td>Pecho</td>
+                            <td>Barra</td>
+                            <td>Media</td>
+                        </tr>
+                        <tr>
+                            <td>Sentadillas</td>
+                            <td>Piernas</td>
+                            <td>Barra</td>
+                            <td>Media</td>
+                        </tr>
+                        <tr>
+                            <td>Curl de bíceps</td>
+                            <td>Brazos</td>
+                            <td>Mancuernas</td>
+                            <td>Fácil</td>
+                        </tr>
+                        <tr>
+                            <td>Abdominales</td>
+                            <td>Abdomen</td>
+                            <td>Ninguno</td>
+                            <td>Fácil</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section id="registro" class="seccion">
+                <div class="formulario">
+                    <h2>Registro de usuario</h2>
+
+                    <form>
+                        <label for="nombre">Nombre:</label>
+                        <input type="text" placeholder=" Nombre">
+
+                        <label for="edad">Edad:</label>
+                         <input type="text" placeholder="Edad">
+
+                        <label for="comentario">Comentario:</label>
+                      <input type="text" placeholder=" Comentarios">
+
+                        <button type="submit">Guardar</button>
+                    </form>
+                </div>
+
+                <div id="galeria" class="galeria">
+                    <h2>Galería de ejercicios</h2>
+
+                    <div class="fotos">
+                        <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=500" alt="Entrenamiento con barra">
+                        <img src="https://images.unsplash.com/photo-1566241142559-40e1dab266c6?w=500" alt="Ejercicio de piernas">
+                        <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=500" alt="Mancuernas">
+                        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500" alt="Área de pesas">
+                    </div>
+                </div>
+            </section>
+
+            <footer id="contacto">
+                <h3>GYMASSIST</h3>
+                <p>Aprende nuevos ejercicios y organiza tu entrenamiento.</p>
+                <p>Contacto: info@gymassist.com</p>
+            </footer>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
